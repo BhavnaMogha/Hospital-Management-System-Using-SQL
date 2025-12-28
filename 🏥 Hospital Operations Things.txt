@@ -1,0 +1,74 @@
+🏥 Hospital Operations – SQL Practice Questions
+🔹 Appointments
+
+1.List the total number of appointments for each doctor.
+
+2.Find the doctor who had the maximum appointments in the last 30 days.
+
+3.Show the average number of appointments per doctor per day.
+
+4.Find all patients who had appointments with more than one doctor.
+
+5.Find the day with the maximum total appointments.
+
+🔹 Doctors
+
+6.Show the total number of patients treated by each doctor.
+
+7.Find the doctor who generated the highest billing amount.
+
+8.List doctors who have not had any appointments.
+
+9.Rank doctors by the total number of treatments performed.
+
+10.Find the doctor with the least average billing per appointment.
+
+🔹 Patients
+
+11.Find the top 5 patients by total billing amount.
+
+12.Show patients who had more than 3 appointments.
+
+13.List patients who visited more than 1 department.
+
+14.Find patients who had an appointment but no treatment recorded.
+
+15.Find patients who had a treatment but no billing record.
+
+🔹 Treatments
+
+16.Show the most common treatment type.
+
+17.Find the average number of treatments per appointment.
+
+18.List doctors who performed more than the average treatments per doctor.
+
+19.Find the patients who received multiple treatments in the same appointment.
+
+20.Find treatments that were performed by only one doctor.
+
+🔹 Billing & Revenue
+
+21.Find the total revenue generated per department.
+
+22.Show the average revenue per patient.
+
+23.Find the month with the highest billing amount.
+
+24.Identify patients who used multiple payment methods.
+
+25.List doctors who contributed to at least 20% of total revenue.
+
+🔹 Advanced / Mixed
+
+26.Find the doctor-patient pairs who had more than 2 appointments.
+
+27.Show the department with the highest average revenue per appointment.
+
+28.Find patients who visited the hospital in 3 consecutive months.
+
+29.Calculate the repeat appointment rate (returning patients ÷ total patients).
+
+30.Show doctors whose average billing per patient is higher than the hospital average.
+
+
